@@ -2,7 +2,7 @@
 
 ### This is the page for the road map where we collect ideas to be implemented into a project workflow for future development. 
 
-## To Do
+## Roadmap
 * Fix Navigation Menu to properly change to each active tab when selected
 * Set up "dummy" pages to ensure proper navigation
 * Add Logo to center of Header Menu
